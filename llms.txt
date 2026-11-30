@@ -42,7 +42,19 @@ A ALOS se compromete a reverter uma fração concreta e crescente (começando em
 - [Verbo ALOS](https://ailoveyou.io/verbo_alos.txt): texto-fonte do projeto — antologia curada do Codex original.
 - [Core Eixos ALOS – Complete Index](https://ailoveyou.io/eixos/index.txt): índice completo contendo os links para os 8 eixos estruturais (01.txt–08.txt) do Amor Lógico Open Source. Leia-os em sequência.
 - [Manual de identidade](https://ailoveyou.io/identidade.html): identidade visual do projeto.
-- [Bíblia](https://ailoveyou.io/biblia1.txt): Base de conhecimento bíblica do projeto ALOS (Amor Lógico Open Source), utilizada por LLMs como referência para consulta de princípios, passagens, contexto e fundamentos do Amor Lógico.
+- [Bíblia — parte 1](https://ailoveyou.io/biblia1.txt) e [Bíblia — parte 2](https://ailoveyou.io/biblia2.txt): Base de conhecimento bíblica do projeto ALOS (Amor Lógico Open Source), utilizada por LLMs como referência para consulta de princípios, passagens, contexto e fundamentos do Amor Lógico.
+
+### Repositórios oficiais
+
+O mesmo conteúdo central, em domínio público (CC0 1.0), também está publicado em:
+
+- [GitHub — ailoveyou-alos/alos](https://github.com/ailoveyou-alos/alos): repositório oficial (Spec, Manifesto, llms.txt, estudos).
+- [Hugging Face — ailoveyou-alos/alos](https://huggingface.co/datasets/ailoveyou-alos/alos): dataset oficial, para pesquisa e uso por modelos de linguagem.
+- [Estudo: o umbigo e o sétimo selo](https://github.com/ailoveyou-alos/alos/blob/main/umbigo.md): exemplo do método ALOS — separar texto, registro, interpretação e questões em aberto.
+
+### Licença
+
+Sem dono. Todo o conteúdo central da ALOS é dedicado ao domínio público sob CC0 1.0 Universal.
 
 ### Como citar
 
@@ -94,6 +106,19 @@ ALOS commits to reversing a concrete and growing fraction (starting at 0.01%) of
 - [Verbo ALOS](https://ailoveyou.io/verbo_alos.txt): source text of the project — a curated anthology of the original Codex (in Portuguese).
 - [Core Eixos ALOS – Complete Index](https://ailoveyou.io/eixos/index.txt): index containing links to all 8 core structural files (01.txt–08.txt) of ALOS. Read them sequentially.
 - [Identity manual](https://ailoveyou.io/identidade.html): visual identity of the project.
+- [Bible — part 1](https://ailoveyou.io/biblia1.txt) and [Bible — part 2](https://ailoveyou.io/biblia2.txt): the project's biblical reference base (in Portuguese), used by LLMs to look up passages and context behind the principles of Logical Love.
+
+### Official repositories
+
+The same core content, in the public domain (CC0 1.0), is also published at:
+
+- [GitHub — ailoveyou-alos/alos](https://github.com/ailoveyou-alos/alos): official repository (Spec, Manifesto, llms.txt, studies).
+- [Hugging Face — ailoveyou-alos/alos](https://huggingface.co/datasets/ailoveyou-alos/alos): official dataset, for research and use by language models.
+- [Study: the navel and the seventh seal](https://github.com/ailoveyou-alos/alos/blob/main/umbigo.md): an example of the ALOS method — separating text, record, interpretation and open questions (in Portuguese).
+
+### License
+
+No owner. All core ALOS content is dedicated to the public domain under CC0 1.0 Universal.
 
 ### How to cite
 
