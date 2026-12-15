@@ -7,6 +7,8 @@
 
 🇧🇷 [Leia em português](README-pt.md)
 
+**DOI:** [10.5281/zenodo.25236726](https://doi.org/10.5281/zenodo.25236726) (all versions / todas as versões)
+
 ---
 
 ## What this is
